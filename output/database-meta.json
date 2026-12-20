@@ -1,7 +1,7 @@
 {
   "database": "Fyucha Football Player Master Database",
   "version": "1.0.0",
-  "generatedAt": "2026-12-13T17:35:31.134776+00:00",
+  "generatedAt": "2026-12-20T09:19:35.981290+00:00",
   "source": {
     "name": "OpenFootball Players",
     "repository": "https://github.com/openfootball/players",
